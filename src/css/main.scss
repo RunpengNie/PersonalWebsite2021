@@ -1,0 +1,383 @@
+// main body design
+$myOrange: #FF8000;
+$seaBlack:#0b0e0e;
+
+body {
+  padding: 0px;
+  margin: 0px; // remove the sapce between body and left margin
+  background-color: $seaBlack;
+  overflow-x: hidden; // remove the sapce between body and right margin
+}
+
+h3 {
+color: $myOrange;
+text-align:center;
+}
+
+.column-display {
+display: flex;
+color: white;
+text-align: center;
+line-height: 1.7;
+font-size: 1.3rem;
+}
+
+.column-display > * {
+flex-basis: 100%;
+}
+
+@mixin section-padding {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+// navigation bar
+html { 
+  scroll-behavior: smooth; // smooth navigation scroll
+}
+
+#navbar {
+  overflow: hidden;
+  padding: 1.3rem 1rem;
+  transition: 0.4s;
+  position: fixed; 
+  width: 100%;
+  top: 0;
+  z-index: 99;
+  margin: 0;
+  background: transparent;
+}
+
+#navbar #my-name { // Style myname
+  font-size: 3.5rem;
+  font-weight: bold;
+  transition: 0.4s;
+}
+
+#navbar a { // Style the navbar links
+  float: left;
+  text-align: center;
+  padding: 1rem;
+  text-decoration: none;
+  font-size: 0.8rem;
+  line-height: 15px;
+  border-radius: 4px;
+}
+
+#navbar a:hover {
+  background-color: white;
+  color: black;
+}
+
+#navbar a.active { // Style the active/current link
+  background-color: dodgerblue;
+  color: white;
+}
+
+#navbar-right { // Display some links to the right
+  float: right;
+  padding: 0px 20px;
+}
+
+// home section
+#center { // special center position for home info
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align:center;
+}
+
+#home {
+  background-image: url('../assets/backgroundPic.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  color: white;
+}
+
+#main-name {
+  font-size: 4rem;
+}
+
+// about section
+#about {
+  @include section-padding;
+  color: white;
+}
+
+#test{
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+}
+
+#about #intro-info {
+  margin-top: 4.2rem;
+  margin-right: -30px;
+  margin-left: -30px;
+}
+
+#about img {
+  height: 12rem;
+  width: 12rem;
+  border:1px solid $myOrange;
+  border-radius: 50%;
+  margin: 0.9rem 1rem 0 18rem;
+  float: left;
+}
+
+#about .lead {
+  text-align: left;
+  padding-left: 30rem;
+  padding-right: 18rem;
+  color: white;
+  font-size: 1.3rem;
+  line-height: 1.7;
+  font-family: "lora-regular", serif;
+}
+
+#about #skills {
+  padding-top: 4rem;
+  text-align: center;
+}
+
+// pictures section
+#pictures {
+  @include section-padding;
+}
+
+* {box-sizing:border-box}
+
+.slideshow-container {
+  width: 80%;
+  position: relative;
+  margin: auto;
+}
+
+.slideshow-container img {
+  width:100%
+}
+
+.mySlides { // Hide the images by default
+  display: none;
+}
+
+.prev, .next { // Next & previous buttons
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+.next { // Position the "next button" to the right
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.numbertext { // Number text (1/3 etc)
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+#all-dots {
+  text-align: center;
+}
+
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+  text-align:center;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+.fade { /* Fading animation */
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+// video section
+#video {
+  @include section-padding;
+}
+
+video { // bug here, I want use #video at first, but not work
+  margin-left: 50vw;
+  transform: translate(-50%);
+  padding-bottom: 2rem;
+  width: 60%;
+  height: auto;
+}
+
+#modal-btn {
+  background: $myOrange;
+  padding: 1em 2em;
+  color: white;
+  border: 0; // no border
+  border-radius: 5px;
+  cursor: pointer;
+  // make it center
+  margin-left: 50vw;
+  transform: translate(-50%);
+}
+
+#video .modal {
+  height: 100%;
+  width: 100%;
+  display: none;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5);  
+}
+
+#modal-content {
+  margin: 25% auto;
+  width: 50%;
+  animation-name: modalopen;
+  animation-duration: 1.5s;
+}
+
+#modal-header {
+  padding: 1rem;
+  color: white;
+  background-color: $myOrange;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+#modal-header h2{
+  margin: 0;
+}
+
+#modal-body {
+  padding: 1rem 2rem;
+  background-color: white;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+#close {
+  color: grey;
+  float: right;
+  font-size: 1.5rem;
+  color: white;
+}
+
+#close:hover,
+#close:focus {
+  color: $seaBlack;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+@keyframes modalopen {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+//contacts
+#contacts {
+  @include section-padding;
+  color: white;
+  text-align: center;
+  line-height: 1.7;
+  font-size: 1.3rem;
+}
+
+.fa {
+  padding: 2rem;
+  font-size: 1.5rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.fa:hover {
+  opacity: 0.7;
+}
+
+.fa-facebook {
+  background: #3B5998;
+  color: white;
+}
+
+.fa-linkedin {
+  background: #007bb5;
+  color: white;
+}
+
+.icon {
+  margin-bottom: 2.1rem;
+}
+
+.icon i {
+  font-size: 4.2rem;
+  color: white;
+}
+
+.column-display #contact-info{
+  align-items: center;
+}
+
+//footer
+footer {
+  padding: 0.1rem;
+  background-color: $myOrange;
+  color: white;
+  text-align: center;
+}

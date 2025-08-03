@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MP1</title>
+    </head>
+    <body>
+
+        <section id = "home">
+            <nav id="navbar">
+                <a id="my-name">Jerry Nie</a>
+                <div id="navbar-right">
+                    <a class="home" href="#home">Home</a>
+                    <a class="about" href="#about">About</a>
+                    <a class="pictures" href="#pictures">Pictures</a>
+                    <a class="video" href="#video">Video</a>
+                    <a class="contacts" href="#contacts">Contacts</a>
+                </div>
+            </nav>
+
+            <div id="center">
+                <h1 id="main-name">Runpeng "Jerry" Nie</h1>
+                <h4> Software Engineer | Data Analyst | Traveler </h4>
+                <h4> Background Picture: Sunset in Puerto Aventuras </h4>
+            </div>
+        </section>
+
+        <section id = "about">
+            <h3>About</h3>
+            <div id = "intro-info">
+                <img src="assets/profilepic.jpg">
+                <h1>Let me introduce myself.</h1>
+                <p class="lead">I'm a graduate student at University of Illinois at Urbana-Champaign, 
+                    and undergrad majoring in Computer Science, artificial intelligence track at 
+                    University of Minnesota Twin Cities. My research interest lies in Natural Language Processing,  
+                    Artificial Intelligence and algorithm. Currently, I'm seeking a full time software engineer 
+                    position. </p>
+            </div>
+            <h1 id = "skills">Skills</h3>
+            <div class = "column-display">
+                <div>
+                    <h4>Languages</h4>
+                    <p>
+                        Java<br>Python<br>C/C++<br>SQL<br>C#<br>Javascript<br>html<br>CSS<br>OCaml
+                    </p>
+                </div>
+                <div>
+                    <h4>Tools&Frameworks</h4>
+                    <p>
+                        MySQL<br>RESTful API<br>React.JS
+                    </p>
+                </div>
+                <div>
+                    <h4>Projects</h4>
+                    <p>
+                        <a href="https://github.com/FlaviusBelisarius/MyDictionary">MyDictionary</a>
+                        <br>
+                        <a href="https://github.com/FlaviusBelisarius/StarWars">StarWars</a>
+                        <br>
+                        <a href="https://github.com/FlaviusBelisarius/FilmRecommendationEngine">FilmRecommendationEngine</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id = "pictures">
+            <h3>Pictures</h3>
+            <div class="slideshow-container">
+
+                <!-- Full-width images with number and caption text -->
+                <div class="mySlides fade">
+                <div class="numbertext">1 / 3</div>
+                <img src="assets/img1.jpg">
+                <div class="text">California 1</div>
+                </div>
+            
+                <div class="mySlides fade">
+                <div class="numbertext">2 / 3</div>
+                <img src="assets/img2.jpg">
+                <div class="text">E University Ave & 5th St</div>
+                </div>
+            
+                <div class="mySlides fade">
+                <div class="numbertext">3 / 3</div>
+                <img src="assets/img3.jpg">
+                <div class="text">Santa Monica's Pacific Park</div>
+                </div>
+            
+                <!-- Next and previous buttons -->
+                <a class="prev">&#10094;</a>
+                <a class="next">&#10095;</a>
+
+            </div>
+            <br>
+            
+            <!-- The dots/circles -->
+            <div id = "all-dots">
+                <span class="dot" id = "dot1"></span>
+                <span class="dot" id = "dot2"></span>
+                <span class="dot" id = "dot3"></span>
+            </div>
+
+        </section>
+
+        <section id = "video">
+            <h3>Video</h3>
+            <br>
+            <video controls autoplay loop muted>
+                <source src = "assets/wave.mp4" type = "video/mp4">
+            </video>
+            <button id="modal-btn">More Information</button>
+            <div id="modal" class="modal">
+                <div id="modal-content">
+                  <div id="modal-header">
+                    <span id="close">&times;</span>
+                    <h2>About This Video</h2>
+                  </div>
+                  <div id="modal-body">
+                    <p>This video was recorded in January 2019, when I was in Cancun, Mexico. 
+                    I was deeply impressed by Cancun's tropical climate and charming coast. 
+                    I love traveling, especially experiencing the cultural and geographical 
+                    environment of different regions. There are several photos I took in 
+                    different areas in the picture section. Thanks to the progress of modern 
+                    technology, I can record my travel in a variety of ways.</p>
+                  </div>
+                </div>
+            </div>
+        </section>
+
+        <section id = "contacts">
+            <h3>Contacts</h3>
+            <h1>I'd Love To Connect With You.</h1>
+            <p>Let me get to know more about you.</p>
+            <br>
+            <br>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+       
+            <div class="column-display" id="contact-info">
+                <div>
+                   <div class="icon">
+                      <i class="fa fa-location-arrow"></i>
+                   </div>
+                   <h5>Where to find me</h5>
+                   <p> 201 N Goodwin Ave <br> Champaign, IL <br> 61801 US </p>
+                </div>
+
+                <div>
+                   <div class="icon">
+                      <i class="fa fa-envelope-o"></i>
+                   </div>
+                   <h5>Email Me At</h5>
+                   <p>runpeng3@illinois.edu<br></p>
+                </div>
+
+                <div>
+                   <div class="icon">
+                      <i class="fa fa-linkedin"></i>
+                   </div>
+                   <h5>Let's Connect</h5>
+                   <a href="https://www.linkedin.com/in/runpeng-nie/" target="_blank">LinkedIn Profile</a>
+                </div>
+
+                <div>
+                    <div class="icon">
+                       <i class="fa fa-facebook"></i>
+                    </div>
+                    <h5>Know more about me</h5>
+                    <a href="https://www.facebook.com/jerry.nie.37" target="_blank">Facebook Profile</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>The End</p>
+        </footer>
+    </body>
+</html>
